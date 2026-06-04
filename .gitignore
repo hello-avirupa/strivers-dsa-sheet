@@ -1,0 +1,8 @@
+*.class
+*ilk
+*pdb
+*.exe
+*.obj
+
+
+.vscode
